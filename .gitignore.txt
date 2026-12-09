@@ -1,0 +1,21 @@
+# Log di TensorBoard
+*tfevents*
+runs/
+
+# Archivi
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
